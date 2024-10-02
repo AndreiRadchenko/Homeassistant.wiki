@@ -8,7 +8,7 @@
 
 # Access to home assistant from Alexa
 
-[YouTube instruction](https://www.youtube.com/watch?v=Ww2LI59IQ0A&t=3s)
+[HA Instruction](https://www.home-assistant.io/integrations/alexa.smart_home/) | [YouTube instruction](https://www.youtube.com/watch?v=Ww2LI59IQ0A&t=3s)
 
 [Lambda function](https://us-east-1.console.aws.amazon.com/lambda/home?region=us-east-1#/functions/nVirginiaAlexaLambda?tab=code) | [My Home skill](https://developer.amazon.com/alexa/console/ask/build/prebuilts/config/amzn1.ask.skill.3e7684ba-368f-451f-be7b-08b41be05fad/development/en_US/smartHome)
 
