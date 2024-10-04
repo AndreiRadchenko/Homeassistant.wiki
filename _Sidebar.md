@@ -1,3 +1,5 @@
 - [Home](Home)
 - [Access homeassistant through https](https)
 - [Access homeassistant with Alexa](alexa)
+- [Homekit](homekit)
+- [Energy monitoring](energy)
